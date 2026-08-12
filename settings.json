@@ -7,7 +7,7 @@
   },
   "server": {
     "ip": "BamX23.aternos.me",
-    "port": :56880,
+    "port": :23099,
     "version": "",
     "try-creative": false
   },
