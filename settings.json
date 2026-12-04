@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "BamX23.aternos.me",
-    "port": :23099,
+    "ip": "BAMV.aternos.me",
+    "port": :61175,
     "version": "",
     "try-creative": false
   },
